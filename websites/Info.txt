@@ -1,0 +1,4 @@
+If you want to use an image in a website, then here's the code
+
+In markdown: ![CurseForge pixel](yourimagelinkfromhere)
+Markdown Website Edition: [![CurseForge pixel](yourimagelinkfromhere)](yourwebsiteurl)
